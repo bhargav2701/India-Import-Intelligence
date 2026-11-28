@@ -1,3 +1,19 @@
+## Data Source
+
+The import data used in this project was downloaded from the official TradeStat portal maintained by the Department of Commerce, Ministry of Commerce and Industry, Government of India.
+
+**Source:** [TradeStat – Export Import Data Bank](https://tradestat.commerce.gov.in/eidb/default.asp)
+
+The project uses:
+- Country-wise import data
+- Commodity-wise import data
+
+**Coverage:** FY 2017–18 to FY 2024–25.
+
+The downloaded datasets were prepared for analysis and imported into MySQL.
+
+
+
 # India Import Intelligence
 
 ## Import Dependency, Country Concentration and Commodity Trends (FY 2017–18 to FY 2024–25)
