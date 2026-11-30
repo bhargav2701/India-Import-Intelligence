@@ -124,7 +124,6 @@ The project uses the following SQL concepts:
 - `OVER()` and window ordering
 - Arithmetic calculations
 - `ROUND()`
-- 
 ## 8. Tools Used
 
 - MySQL
